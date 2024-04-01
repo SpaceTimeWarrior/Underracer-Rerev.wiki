@@ -1,4 +1,5 @@
 campaign
+
 1.[[ruins]]
 
 2.[[snowdin]]
@@ -6,6 +7,7 @@ campaign
 3.[[waterfall]](working on)
 
 free race
+
 1.[[ruins]]
 
 2.[[snowdin forest]]
@@ -19,6 +21,7 @@ free race
 6.[[hotland]]
 
 boss races
+
 1.[[toriel's racehouse]]
 
 2.[[flowey's race]]
