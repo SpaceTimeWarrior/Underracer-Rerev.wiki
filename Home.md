@@ -1,4 +1,5 @@
 ![](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/title.png)
+![spoiler alert](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/spoilers.png)
 
 Welcome to the Underracer-Rerev wiki!
 
