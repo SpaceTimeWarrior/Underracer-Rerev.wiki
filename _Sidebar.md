@@ -63,4 +63,30 @@
 
       31.[[custom yellow asriel]]
 3. [[locations]]
+     1.[[ruins]]
+
+     2.[[snowdin]]
+
+     3.[[waterfall]](working on)
+
+     4.[[ruins]]
+
+     5.[[snowdin forest]]
+
+     6.[[waterfall]]
+
+     7.[[core]]
+
+     8.[[christmas race]]
+
+     9.[[hotland]]
+
+     10.[[toriel's racehouse]]
+
+     11.[[flowey's race]]
+
+     12.[[papryrus' race]]
+
+     13.[[undyne sprint]] (working on)
+
 4. [[achievements]]
