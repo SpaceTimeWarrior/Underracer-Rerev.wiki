@@ -7,7 +7,7 @@ this is a fan update of the fan game underracer
 
 original fan game [Game jolt](https://gamejolt.com/games/underracer/167327) / [Github](https://github.com/TheGravyNator/UnderRacer)
 
-original game it is based on [undertale](https://undertale.com/) / [steam](https://store.steampowered.com/app/391540/Undertale/)
+original game it is based on [undertale](https://undertale.com/) / [steam](https://store.steampowered.com/app/391540/Undertale/) / [wiki](https://undertale.fandom.com/wiki/Main_Page)
 
 [[characters]]![chara image](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/char%20select/chara%20select%200.png)
 
