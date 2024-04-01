@@ -1,4 +1,4 @@
-![[[home]]](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/title.png)
+![](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/title.png)
 
 Welcome to the Underracer-Rerev wiki!
 
