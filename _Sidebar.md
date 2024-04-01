@@ -63,6 +63,7 @@
 
       31.[[custom yellow asriel]]
 3. [[locations]]
+
      1.[[ruins]]
 
      2.[[snowdin]]
