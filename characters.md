@@ -77,3 +77,5 @@
 3. ![custom characters](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/char%20select/custom%20select.png)
 
    1.[[custom yellow asriel]]
+
+[[home]]
