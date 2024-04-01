@@ -1,3 +1,7 @@
+this page is a selection of all the playable characters.
+
+[original game wiki](https://undertale.fandom.com/wiki/Category:Characters)
+
 1. ![undertale characters or underracer characters](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/char%20select/undertale%20select.png)
    1. ![page 1](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/char%20select/page%201.png)
       row 1
