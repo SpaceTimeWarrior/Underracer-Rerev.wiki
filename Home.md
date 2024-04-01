@@ -11,6 +11,6 @@ original game it is based on [undertale](https://undertale.com/) / [steam](https
 
 [[characters]]![chara image](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/char%20select/chara%20select%200.png)
 
-[[locations]]
+[[locations]]![location select image](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/locations/level%20select.PNG)
 
 [[achievements]] ![achievements image](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/achievements/achievements.png)
