@@ -1,4 +1,66 @@
 1. [[home]]
 2. [[characters]]
+
+      1.[[frisk]]
+
+      2.[[toriel]]
+
+      3.[[asgore]]
+
+      4.[[flowey]]
+
+      5.[[sans]]
+
+      6.[[papyrus]]
+
+      7.[[alphys]]
+
+      8.[[undyne]]
+
+      9.[[mettaton]]
+
+      10.[[mettaton ex]]
+
+      11.[[burgerpants]]
+
+      12.[[muffet]]
+
+      13.[[napstablook]]
+
+      14.[[mad dummy]]
+
+      15.[[monster kid]]
+
+      16.[[tem]]
+
+      17.[[grilby]]
+
+      18.[[doggo]]
+
+      19.[[toby]]
+
+      20.[[asriel]]
+
+      21.[[gaster]]
+
+      22.[[undyne bike]]
+
+      23.[[froggit]]
+
+      24.[[vegitoid]]
+
+      25.[[ice cap]]
+
+      26.[[hacker frisk]]
+
+      27.[[asriel god of hyperdeath]]
+
+      28.[[underswap sans]]
+
+      29.[[underfell papyrus]]
+
+      30.[[StoryShift chara]]
+
+      31.[[custom yellow asriel]]
 3. [[locations]]
 4. [[achievements]]
