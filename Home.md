@@ -6,8 +6,8 @@ original fan game [Game jolt](https://gamejolt.com/games/underracer/167327) / [G
 
 original game it is based on [undertale](https://undertale.com/) / [steam](https://store.steampowered.com/app/391540/Undertale/)
 
-[[characters]]
+[[characters]]![chara image](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/char%20select/chara%20select%200.png)
 
 [[locations]]
 
-[[achievements]]
+[[achievements]] ![achievements image](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/achievements/achievements.png)
