@@ -29,3 +29,5 @@ boss races
 3.[[papryrus' race]]
 
 4.[[undyne sprint]] (working on)
+
+[[home]]
