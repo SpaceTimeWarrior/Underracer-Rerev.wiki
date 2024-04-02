@@ -2,7 +2,7 @@ image of selector  image of front view  image of side view image of back view
 
 Character Name:[[character template]]
 
-is this a skin of another character(only include if it is): original character. 
+is this a skin of another character(only include if it is): original [[characters]]. 
 
 character stats: image of the stats screen 
 
