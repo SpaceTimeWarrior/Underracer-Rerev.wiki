@@ -6,3 +6,7 @@ character stats: image of the stats screen
 
 original wiki link
 
+(same in all)
+[[characters]]
+
+[[home]]
