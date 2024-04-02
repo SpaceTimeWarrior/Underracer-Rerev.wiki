@@ -103,3 +103,4 @@
      1. [[character template]]
      2. [[location template]]
      3. [[achievement template]]
+     4. [[custom character template]]
