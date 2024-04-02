@@ -99,3 +99,7 @@
      3. [[special attack]]
 
      4. [[flowey souls]]
+5. [[templates]]
+     1. [[character template]]
+     2. [[location template]]
+     3. [[achievement template]]
