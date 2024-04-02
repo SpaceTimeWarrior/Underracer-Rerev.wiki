@@ -66,9 +66,7 @@ this page is a selection of all the playable characters.
 
    2. ![page 2](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/character/page%202.png)
 
-      1.[[hacker frisk]]
-
-      2.[[asriel god of hyperdeath]]
+      1.[[asriel god of hyperdeath]]
 
 2. ![Au characters](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/character/AU%20select.png)
 
@@ -77,6 +75,8 @@ this page is a selection of all the playable characters.
    2.[[underfell papyrus]]
 
    3.[[StoryShift chara]]
+
+   4.[[hacker frisk]]
 
 3. ![custom characters](https://github.com/SpaceTimeWarrior/Underracer-Rerev/blob/main/wiki%20imiges/character/custom%20select.png)
 
